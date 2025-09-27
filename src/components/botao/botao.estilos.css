@@ -1,0 +1,15 @@
+.botao {
+  background-color: #17d9b1;
+  color: #212121;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 120%;
+}
+
+.botao:hover {
+  cursor: pointer;
+  opacity: 0.9;
+}

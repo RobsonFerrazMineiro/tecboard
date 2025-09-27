@@ -1,0 +1,19 @@
+.lista-suspensa {
+  background-color: transparent;
+  border: 1px solid #4a4949;
+  border-radius: 8px;
+  padding: 8px 16px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 120%;
+}
+
+.lista-suspensa:focus {
+  outline: none;
+  border-color: #17d9b1;
+}
+
+.lista-suspensa .opcao {
+  color: #4a4949;
+}
